@@ -47,11 +47,11 @@ Nyilvános repóm kevés, mert szinte minden ügyfélrendszer, amin dolgozom, pr
 A Lioner blogjára írok, főleg arról, amibe az ügyfeleink belefutnak: mikor kell Excel helyett rendszer, mire figyelj fejlesztőválasztásnál, mit lehet kezdeni egy félbemaradt projekttel.
 
 <!-- BLOG:START -->
+- [Saját MCP szerver vagy MCP hub? Így döntsd el, kire bízod a céges adataidat](https://lioner.hu/blog/sajat-mcp-szerver-vagy-mcp-hub) · 2026. december 14.
 - [Mennyi kattintást hoz az AI Overview? Már a Search Console is megmutatja](https://lioner.hu/blog/ai-overview-kattintasok-search-console) · 2026. december 3.
 - [Tud a Claude magyarul diktálni? Kipróbáltuk Desktopon és mobilon](https://lioner.hu/blog/claude-magyar-diktalas) · 2026. november 27.
 - [Biztonságos még a PHP? Veszélyben van a weboldalad?](https://lioner.hu/blog/biztonsagos-meg-a-php-veszelyben-van-a-weboldalad) · 2026. november 19.
 - [Mit tud egy fejlesztő, amit egy vibe coder nem?](https://lioner.hu/blog/vibe-coding-vagy-fejleszto) · 2026. november 1.
-- [Claude Dashboard lépésről lépésre: élő kimutatás a céges adataidból](https://lioner.hu/blog/claude-dashboard-beallitasa) · 2026. október 15.
 <!-- BLOG:END -->
 
 Az összes cikkem: [lioner.hu/blog/szerzo/farkas-peter](https://lioner.hu/blog/szerzo/farkas-peter)
